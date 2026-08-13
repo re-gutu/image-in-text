@@ -1,4 +1,3 @@
-import gsap from "gsap";
 
 const DESKTOP_MIN = 1000;
 const TILT_MAX = 25;
